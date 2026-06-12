@@ -1,16 +1,56 @@
-# React + Vite
+SplitApp Live - The Smart Way to Split Bills
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Stop doing mental math at restaurants. Stop sending awkward Venmo requests. SplitApp makes group bill splitting instant, fair, and stress-free.
 
-Currently, two official plugins are available:
+HOW IT WORKS:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Host takes a photo of the receipt
+AI automatically detects all items and prices
+Share a room code or QR code with your group
+Guests join and tap what they ate
+App calculates exactly who owes what
+Everyone settles up with one tap
+FEATURES: 🤖 AI-Powered Receipt Scanning
 
-## React Compiler
+Instantly recognizes items, prices, taxes, and tips
+Corrects errors with one tap
+No manual entry needed
+💰 Smart Splitting
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Automatically calculates per-person totals
+Handles taxes and service charges
+Shows itemized breakdown
+🌐 Real-Time Sync
 
-## Expanding the ESLint configuration
+Everyone sees updates instantly
+Works offline with Firestore
+No waiting for refreshes
+💳 Easy Payment Tracking
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Mark payments instantly
+NFC tap-to-pay support
+Instapay deep link integration
+Manual payment marking
+🎯 Share & Invite
+
+Generate QR codes
+Copy room codes
+Send via WhatsApp, Email, etc.
+No login required
+🌙 Dark Mode
+
+Easy on the eyes
+Perfect for dim restaurants
+🌍 Multi-Currency
+
+Egyptian Pound (EGP)
+US Dollar (USD)
+Euro (EUR)
+British Pound (GBP)
+PERFECT FOR: ✅ Restaurant dinners ✅ Group vacations ✅ Road trips ✅ Friend gatherings ✅ Office lunch splits ✅ Any group expense
+
+NO SIGNUP. NO ADS. NO COMPLICATED MATH.
+
+Just snap, share, and settle up.
+
+Made with ❤️ by Haytham El Sheikh
